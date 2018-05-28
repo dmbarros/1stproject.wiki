@@ -4,10 +4,10 @@
 ### The purpose of this project is to create a VPC and Internet Gateway with 1 Public and 1 Private subnet.
 ### The Public subnet will contain a NAT and a Bastion instances;
 ### The Private subnet will contain a private host, not accessible from the internet.
-
 ### The goal is to reach the private host through the bastion and successfully ping google.com
-
 ### The following steps were taken to setup the environment:
+
+
 
 1. From AWS Services menu select "VPC" (under Networking & Content Delivery)
 2. Once on VPC Dashboard select "Start VPC Wizard"
@@ -53,7 +53,7 @@
 	16.2 if you get an error saying Unprotected Private key file or "Permissions 0644 for '/home/ec2-user/DSTIkey.pem' are too open." go to the file and change permissions executing "chmod 0400 DSTIkey.pem" and try the ssh command again;
 17. once you establish the connection to the Private host run "ping -c5 google.com".
 
-If all steps above were taken you should successfully get 5 packets back from google.com
+### If all steps above were taken you should successfully get 5 packets back from google.com
 
 
 
