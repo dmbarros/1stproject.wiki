@@ -1,4 +1,4 @@
-### 1st AWS project
+# 1st AWS project
 ## Created on May 27, 2018
 
 ## The purpose of this project is to create a VPC and Internet Gateway with 1 Public and 1 Private subnet.
