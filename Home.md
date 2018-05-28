@@ -1,13 +1,13 @@
 ### 1st AWS project
-Created on May 27, 2018
+## Created on May 27, 2018
 
-The purpose of this project is to create a VPC and Internet Gateway with 1 Public and 1 Private subnet.
-The Public subnet will contain a NAT and a Bastion instances;
-The Private subnet will contain a private host, not accessible from the internet.
+## The purpose of this project is to create a VPC and Internet Gateway with 1 Public and 1 Private subnet.
+## The Public subnet will contain a NAT and a Bastion instances;
+## The Private subnet will contain a private host, not accessible from the internet.
 
-The goal is to reach the private host through the bastion and successfully ping google.com
+## The goal is to reach the private host through the bastion and successfully ping google.com
 
-The following steps were taken to setup the environment:
+## The following steps were taken to setup the environment:
 
 1. From AWS Services menu select "VPC" (under Networking & Content Delivery)
 2. Once on VPC Dashboard select "Start VPC Wizard"
